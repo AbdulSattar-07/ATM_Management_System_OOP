@@ -1,0 +1,29 @@
+Title: ATM Management System (OOP)
+Slug: atm-management-system-oop (auto-generated)
+
+Description: Console-based ATM management system implemented using object-oriented principles. Supports account management, balance inquiry, withdrawals, deposits, and PIN change.
+
+Full Description: 
+An object-oriented ATM simulation designed to model core ATM operations. Implemented as a standalone application demonstrating class design, encapsulation, inheritance, and basic file-based persistence. Users can create accounts, authenticate with PIN, check balances, deposit and withdraw funds, and view transaction history. Built as a learning project to showcase OOP design patterns and program structure.
+
+Year: 2023
+Status: Completed
+Rating: 4.8
+Featured: ✓ (checked)
+Order: 1
+
+GitHub URL: https://github.com/AbdulSattar-07/ATM_Management_System_OOP
+Live URL: (leave empty if not deployed)
+
+Categories: Select "OOP", "Systems"
+Technologies: Select "Java", "Object-Oriented Programming", "File I/O"
+
+Features (one per line):
+Account creation and management
+PIN-based authentication
+Balance inquiry, deposit, and withdrawal
+Transaction history logging (file-based)
+Input validation and error handling
+OOP design with classes for Account, ATM, Transaction
+Simple persistence using local files
+Console-based user interface
