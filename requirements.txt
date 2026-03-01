@@ -1,1 +1,9 @@
+django
+langchain-openai
+langchain
+langgraph
+chromadb
+pymysql
+python-dotenv
+pydantic
 streamlit==1.39.0
